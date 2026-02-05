@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title></title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        
+    </head>
+    <body>
+        <script>
+            //declare array
+            var arr=[1,2,1,3,4];
+            console.log(arr)//(5)[1,2,3,1,4]
+            var arr1=new Array(1,2,3,4,5)
+            console.log(arr1)//(5)[1,2,3,4,5]
+            //accessing
+            console.log(arr[0])//1
+            console.log(arr[6])//undefined
+            //add element in an array
+            arr[5]=6;
+            console.log(arr)//(6)[1,2,1,3,4,6]
+            arr1[100]=25;
+            console.log(arr1)//(101)[1,2,1,3,4,6,emptyx94,25]
+            console.log(arr1[99])//undefined
+            //update element in an array
+            arr1[4]=6
+            console.log(arr1)
+            //heterogeneous -array can accept different data types in the single variable
+            var arr3=[1,2,3,'a','harika',12.56]
+            console.log(arr3)
+            //length
+            console.log(arr.length)
+            console.log(arr1.length)
+            console.log(arr3.length)
+            //push
+            arr.push(6)
+            console.log(arr)
+            arr.pop()
+            console.log(arr)
+            arr.unshift(25)
+            console.log(arr)
+            arr.shift()
+            console.log(arr)
+            console.log(arr.indexOf(2))
+            console.log(arr.indexOf(1))
+            console.log(arr.indexOf(5))
+            console.log(arr.slice(1,4))
+            for(let i=0;i< arr.length;i++){
+                console.log(arr[i])
+            }
+            console.log("for of")
+            for(x of arr){
+                console.log(x)
+            }
+            // var arr=prompt("enter array:").split("")
+            // for(let i=0;i<arr.length;i++){
+            //     console.log(arr[i])
+            // }
+            // let n=prompt("enter size of array")
+            // let arrs=[]
+            // for(let i=0;i<n;i++){
+            //     arrs[i]=prompt("enter elemrnt "+(i+1))
+            // }
+            // for(let i=0;i<arrs.length;i++){
+            //     console.log(arr[i])
+            // }
+            var sum=0;
+            for(let i=0;i<arr.length;i++){
+                  let temp=arr[i];
+                  sum=sum+temp;
+            }
+            console.log("sum of elements in array"+sum)
+            console.log(arr.length)
+            let temp=arr.length,avg=0,sums=0;
+            for(let i=0;i<arr.length;i++){
+                sums=sums+arr[i];
+            }
+            avg=sum/temp;
+            console.log(avg)
+            let max=0;
+            for(let i=0;i<=arr.length;i++){
+              if(max<arr[i]){
+                max=arr[i]
+              }
+            }
+            console.log(max)
+            let min=arr[0];
+            for(let i=1;i<=arr.length;i++){
+              if(arr[i]<min){
+                min=arr[i]
+              }
+            }
+            console.log(min)
+            let target=6
+            for(let i=0;i<=arr.length;i++){
+                if(arr[i]==target){
+                    console.log("target is persent")
+                }
+            }
+            let arrs=[1,2,3,4,5,6,7,8,9,10]
+            let cnt=0,count=0;
+            for(let i=0;i<=arrs.length-1;i++){
+               if(arrs[i]%2==0){
+                count++;
+               }else{
+                cnt++;
+               }
+            }
+            console.log("Even number count in array"+count+"\n"+"odd number count in array"+cnt)
+            let array=[1,2,-3,0,4,-5,6,7,-8,0,9,10]
+            let p=0,n=0,z=0;
+            for(let i=0;i<array.length;i++){
+                if(array[i]>0){
+                    p++;
+                }else if(array[i]<0){
+                    n++;
+                }else{
+                    z++;
+                }
+            }
+            console.log("postive count:"+p+"\n"+"negative count:"+n+"\n"+"zero count:"+z)
+            let even=[]
+            for(let i=0;i<=arrs.length-1;i++){
+               if(arrs[i]%2==0){
+               even.push(arrs[i])
+               }
+            }
+            console.log("the even number in an array:"+even)
+            let odd=[]
+            for(let i=0;i<=arrs.length-1;i++){
+               if(arrs[i]%2!=0){
+               odd.push(arrs[i])
+               }
+            }
+            console.log("the odd number in an array:"+odd)
+        </script>
+  
+    </body>
+</html>
